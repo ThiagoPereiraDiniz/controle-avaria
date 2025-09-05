@@ -1,0 +1,171 @@
+/* Reset básico */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Body */
+body {
+  background-color: #f5f7fa;
+  color: #333;
+}
+
+/* Header */
+header {
+  background: linear-gradient(90deg, #4b6cb7, #182848);
+  color: #fff;
+  text-shadow: 1px 1px 3px rgba(0,0,0,0.3);
+  font-weight: 600;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+/* Botões principais */
+button {
+  transition: all 0.3s ease;
+}
+
+button:hover {
+  transform: scale(1.05);
+  opacity: 0.9;
+}
+
+/* Tabela */
+table {
+  background-color: #fff;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+}
+
+thead th {
+  background-color: #4b6cb7;
+  color: #fff;
+  text-align: center;
+}
+
+tbody tr {
+  transition: background-color 0.3s;
+}
+
+tbody tr:hover {
+  background-color: #e6f0ff;
+}
+
+td img {
+  border-radius: 4px;
+  max-height: 50px;
+}
+
+/* Modais */
+.modal-content {
+  border-radius: 12px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+}
+
+.modal-header {
+  background-color: #4b6cb7;
+  color: #fff;
+  font-weight: 600;
+}
+
+.modal-footer button {
+  font-weight: 600;
+}
+
+/* Inputs */
+input[type="text"], input[type="number"], input[type="file"] {
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  transition: all 0.2s ease;
+}
+
+input:focus {
+  border-color: #4b6cb7;
+  box-shadow: 0 0 5px rgba(75,108,183,0.3);
+  outline: none;
+}
+
+/* Botões de ação */
+.btn-avaria {
+  background-color: #ff9f1c;
+  color: #fff;
+  border: none;
+}
+
+.btn-avaria:hover {
+  background-color: #ffb74d;
+}
+
+.btn-delete {
+  background-color: #e63946;
+  color: #fff;
+  border: none;
+}
+
+.btn-delete:hover {
+  background-color: #ff6b81;
+}
+
+#exportCsv {
+  background-color: #0096c7;
+  color: #fff;
+  border: none;
+}
+
+#exportCsv:hover {
+  background-color: #00b4d8;
+}
+
+#exportPdf {
+  background-color: #f77f00;
+  color: #fff;
+  border: none;
+}
+
+#exportPdf:hover {
+  background-color: #ff9f1c;
+}
+
+#resetBase {
+  background-color: #d62828;
+  color: #fff;
+  border: none;
+}
+
+#resetBase:hover {
+  background-color: #ff4d6d;
+}
+
+/* Responsividade */
+@media (max-width: 768px) {
+  table, thead, tbody, th, td, tr {
+    display: block;
+  }
+
+  thead tr {
+    display: none;
+  }
+
+  tbody tr {
+    margin-bottom: 15px;
+    border-bottom: 2px solid #ddd;
+  }
+
+  td {
+    padding-left: 50%;
+    position: relative;
+    text-align: left;
+  }
+
+  td::before {
+    position: absolute;
+    top: 12px;
+    left: 15px;
+    width: 45%;
+    font-weight: 600;
+    white-space: nowrap;
+    content: attr(data-label);
+  }
+}
